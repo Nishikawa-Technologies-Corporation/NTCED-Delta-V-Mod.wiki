@@ -95,3 +95,7 @@ Range - 1200 Meters
 Pull Force - 250 nm
 
 Shove Force - 325 nm
+
+> [!NOTE]
+> * Every 1 unit of power is 1 kW
+> * Every 10px is 1 Meter
